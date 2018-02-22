@@ -12,7 +12,7 @@ Welcome to the Zuul wiki!
   
 - Finally execute : **mvn clean install** from commandline. This will generate a war fie called : zuul-web/target/zuul-web-1.3-SNAPSHOT.war
 - Copy this war to webapps tomcat folder. You could rename from zuul-web-1.3-SNAPSHOT.war to zull.war  to make it simple.
-- Open your favorite browser pointng at http:localhost:8080/zull
+- Open your favorite browser pointing at http:localhost:8080/zull
 - Click in login and enter this crendentials :
   - user : admin
   - password : demo
