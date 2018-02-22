@@ -2,9 +2,9 @@ Welcome to the Zuul wiki!
 
 # Instalation from Source Code
 
-- Clone https://github.com/utec/base-zuul.git
+- Clone dependencies https://github.com/utec/base-zuul.git
 - Execute : **mvn clean install** from commandline
-- Clone https://github.com/utec/Zuul.git
+- Clone web and data projects https://github.com/utec/Application-Configuration-Management.git
 - Copy this file
   - From zuul-web/src/main/resources/examples/zuul-data-config.properties to zuul-web/src/main/resources/zuul-data-config.properties
 - For demo purposes modify this file zuul-web/src/main/webapp/WEB-INF/web.xml  19 line :
